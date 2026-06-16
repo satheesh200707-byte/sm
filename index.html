@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bike Store</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+header{
+    background:#111;
+    color:white;
+    padding:15px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#ff6600;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+.hero{
+    background:url('https://images.unsplash.com/photo-1558981806-ec527fa84c39')
+    center/cover;
+    height:500px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:50px;
+}
+
+.hero p{
+    font-size:20px;
+    margin:15px 0;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:#ff6600;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+section{
+    padding:50px;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:30px;
+    color:#333;
+}
+
+.bike-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.bike-card{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.bike-card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.bike-card h3{
+    padding:10px;
+}
+
+.bike-card p{
+    padding:0 10px 10px;
+}
+
+.price{
+    color:red;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.buy-btn{
+    display:block;
+    text-align:center;
+    background:#111;
+    color:white;
+    padding:10px;
+    text-decoration:none;
+}
+
+.about{
+    text-align:center;
+    line-height:1.8;
+}
+
+.contact{
+    max-width:600px;
+    margin:auto;
+}
+
+.contact input,
+.contact textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+}
+
+.contact button{
+    background:#ff6600;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    cursor:pointer;
+}
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">Bike Store</div>
+
+<nav>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">Bikes</a></li>
+<li><a href="#">About</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h1>Welcome to Bike Store</h1>
+<p>Find Your Dream Bike Today</p>
+<a href="https://www.bikedekho.com/" class="btn">Shop Now</a>
+</div>
+</section>
+
+<section id="bikes">
+<h2 class="section-title">Popular Bikes</h2>
+
+<div class="bike-container">
+
+<div class="bike-card">
+<img src="yamaha r15.jpeg" alt="">
+<h3>Yamaha R15</h3>
+<p>Sporty design with powerful performance.</p>
+<p class="price">₹1,85,000</p>
+<a href="#" class="buy-btn">Buy Now</a>
+</div>
+
+<div class="bike-card">
+<img src="royal enfield.jpeg" alt="">
+<h3>Royal Enfield Classic 350</h3>
+<p>Classic styling and comfortable ridic.</p>
+<p class="price">₹2,10,000</p>
+<a href="#" class="buy-btn">Buy Now</a>
+</div>
+<div class="bike-card">
+<img src="duke 200.jpeg" alt="">
+<h3>KTM Duke 200</h3>
+<p>Street bike with aggressive looks.</p>
+<p class="price">₹1,95,000</p>
+<a href="#" class="buy-btn">Buy Now</a>
+</div>
+<div class="bike-card">
+<img src="ns 200.jpeg" alt="">
+<h3>Bajaj Pulsar NS200</h3>
+<p>Powerful engine and stylish body.</p>
+<p class="price">₹1,65,000</p>
+<a href="#" class="buy-btn">Buy Now</a>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2 class="section-title">About Us</h2>
+
+<div class="about">
+<p>
+Bike Store is a trusted bike showroom offering premium bikes,
+excellent customer service, and affordable prices. Explore
+our latest collections and ride your dream bike home.
+</p>
+</div>
+</section>
+
+<section>
+<h2 class="section-title">Contact Us</h2>
+
+<div class="contact">
+<form>
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<textarea rows="5" placeholder="Message"></textarea>
+
+<button type="submit">Send Message</button>
+</form>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Bike Store. All Rights Reserved.</p>
+</footer>
+
+<script>
+document.querySelector("form").addEventListener("submit",function(e){
+    e.preventDefault();
+    alert("Thank you! We will contact you soon.");
+});
+</script>
+
+</body>
+</html>5
